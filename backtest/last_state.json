@@ -1,0 +1,672 @@
+{
+ "gem": {
+  "state": {
+   "name": "gem",
+   "title": "GEM (Antonacci 단순형) — SPY / AGG 12개월 모멘텀",
+   "capital_krw": 20000000,
+   "cash_krw": 20247.587796840817,
+   "positions": {
+    "SPY": {
+     "shares": 37.694547977311906,
+     "avg_cost_usd": 397.832,
+     "last_px": 397.832
+    }
+   },
+   "last_date": "2026-12-09",
+   "last_rebal_month": "2026-12",
+   "trades": 53,
+   "current_targets": {
+    "SPY": 1.0
+   },
+   "last_signal": {
+    "SPY_12m": 0.0981,
+    "AGG_12m": -0.0087,
+    "pick": "SPY"
+   }
+  },
+  "recent_fills": [
+   {
+    "date": "2023-03-01",
+    "strategy": "gem",
+    "symbol": "SPY",
+    "side": "BUY",
+    "shares": 39.152856,
+    "price_usd": 376.509,
+    "fx": 1321.6,
+    "amount_krw": 19570020.0,
+    "fee_krw": 48730.0
+   },
+   {
+    "date": "2023-04-03",
+    "strategy": "gem",
+    "symbol": "SPY",
+    "side": "SELL",
+    "shares": 39.152856,
+    "price_usd": 393.466,
+    "fx": 1308.05,
+    "amount_krw": 20060363.0,
+    "fee_krw": 50352.0
+   },
+   {
+    "date": "2023-04-03",
+    "strategy": "gem",
+    "symbol": "AGG",
+    "side": "BUY",
+    "shares": 175.596465,
+    "price_usd": 86.9432,
+    "fx": 1308.05,
+    "amount_krw": 20059872.0,
+    "fee_krw": 49950.0
+   },
+   {
+    "date": "2023-05-01",
+    "strategy": "gem",
+    "symbol": "AGG",
+    "side": "SELL",
+    "shares": 175.596465,
+    "price_usd": 86.1737,
+    "fx": 1342.79,
+    "amount_krw": 20227508.0,
+    "fee_krw": 50772.0
+   },
+   {
+    "date": "2023-05-01",
+    "strategy": "gem",
+    "symbol": "SPY",
+    "side": "BUY",
+    "shares": 37.694548,
+    "price_usd": 397.832,
+    "fx": 1342.79,
+    "amount_krw": 20227340.0,
+    "fee_krw": 50367.0
+   }
+  ]
+ },
+ "gtaa": {
+  "state": {
+   "name": "gtaa",
+   "title": "GTAA (Faber 13 단순형) — 10개 자산 10개월 추세",
+   "capital_krw": 20000000,
+   "cash_krw": 21293.984651335515,
+   "positions": {
+    "DBC": {
+     "shares": 311.1865152805433,
+     "avg_cost_usd": 28.176417705595654,
+     "last_px": 29.92
+    },
+    "SPY": {
+     "shares": 12.601584346437825,
+     "avg_cost_usd": 735.1955703290805,
+     "last_px": 739.05
+    },
+    "VNQ": {
+     "shares": 98.05717756012677,
+     "avg_cost_usd": 95.01506831501104,
+     "last_px": 94.98
+    }
+   },
+   "last_date": "2026-12-09",
+   "last_rebal_month": "2026-12",
+   "trades": 829,
+   "current_targets": {
+    "SPY": 0.3333333333333333,
+    "VNQ": 0.3333333333333333,
+    "DBC": 0.3333333333333333
+   },
+   "last_signal": {
+    "above": [
+     "SPY",
+     "VNQ",
+     "DBC"
+    ],
+    "gap_vs_sma": {
+     "SPY": 0.0134,
+     "IWM": -0.0092,
+     "QQQ": -0.0144,
+     "VGK": -0.0165,
+     "EWJ": -0.0089,
+     "VWO": -0.0431,
+     "VNQ": 0.0133,
+     "DBC": 0.0101,
+     "GLD": -0.1825,
+     "TLT": -0.0292
+    },
+    "pick": "3개 동등가중"
+   }
+  },
+  "recent_fills": [
+   {
+    "date": "2026-12-01",
+    "strategy": "gtaa",
+    "symbol": "QQQ",
+    "side": "SELL",
+    "shares": 6.059531,
+    "price_usd": 670.01,
+    "fx": 1323.98,
+    "amount_krw": 5351130.0,
+    "fee_krw": 13432.0
+   },
+   {
+    "date": "2026-12-01",
+    "strategy": "gtaa",
+    "symbol": "VGK",
+    "side": "SELL",
+    "shares": 46.400582,
+    "price_usd": 85.64,
+    "fx": 1323.98,
+    "amount_krw": 5237515.0,
+    "fee_krw": 13146.0
+   },
+   {
+    "date": "2026-12-01",
+    "strategy": "gtaa",
+    "symbol": "SPY",
+    "side": "BUY",
+    "shares": 7.114168,
+    "price_usd": 739.05,
+    "fx": 1323.98,
+    "amount_krw": 6992489.0,
+    "fee_krw": 17412.0
+   },
+   {
+    "date": "2026-12-01",
+    "strategy": "gtaa",
+    "symbol": "VNQ",
+    "side": "BUY",
+    "shares": 55.073428,
+    "price_usd": 94.98,
+    "fx": 1323.98,
+    "amount_krw": 6956778.0,
+    "fee_krw": 17323.0
+   },
+   {
+    "date": "2026-12-01",
+    "strategy": "gtaa",
+    "symbol": "DBC",
+    "side": "BUY",
+    "shares": 184.042767,
+    "price_usd": 29.92,
+    "fx": 1323.98,
+    "amount_krw": 7323424.0,
+    "fee_krw": 18236.0
+   }
+  ]
+ },
+ "trend200": {
+  "state": {
+   "name": "trend200",
+   "title": "200일선 타이밍 — SPY vs 200일 SMA (위험 ON/OFF)",
+   "capital_krw": 20000000,
+   "cash_krw": 52847795.727904074,
+   "positions": {},
+   "last_date": "2026-12-09",
+   "last_rebal_month": "2026-12",
+   "trades": 66,
+   "current_targets": {},
+   "last_signal": {
+    "close": 724.75,
+    "sma200": 733.06,
+    "gap": -0.0113,
+    "state": "위험 OFF"
+   }
+  },
+  "recent_fills": [
+   {
+    "date": "2026-03-20",
+    "strategy": "trend200",
+    "symbol": "SPY",
+    "side": "SELL",
+    "shares": 59.683138,
+    "price_usd": 645.301,
+    "fx": 1489.84,
+    "amount_krw": 57121209.0,
+    "fee_krw": 143376.0
+   },
+   {
+    "date": "2026-04-08",
+    "strategy": "trend200",
+    "symbol": "SPY",
+    "side": "BUY",
+    "shares": 57.266369,
+    "price_usd": 672.603,
+    "fx": 1477.6,
+    "amount_krw": 57169943.0,
+    "fee_krw": 142355.0
+   },
+   {
+    "date": "2026-11-19",
+    "strategy": "trend200",
+    "symbol": "SPY",
+    "side": "SELL",
+    "shares": 57.266369,
+    "price_usd": 715.87,
+    "fx": 1330.4,
+    "amount_krw": 54294997.0,
+    "fee_krw": 136282.0
+   },
+   {
+    "date": "2026-11-30",
+    "strategy": "trend200",
+    "symbol": "SPY",
+    "side": "BUY",
+    "shares": 55.388478,
+    "price_usd": 732.92,
+    "fx": 1331.47,
+    "amount_krw": 54294997.0,
+    "fee_krw": 135196.0
+   },
+   {
+    "date": "2026-12-04",
+    "strategy": "trend200",
+    "symbol": "SPY",
+    "side": "SELL",
+    "shares": 55.388478,
+    "price_usd": 728.08,
+    "fx": 1316.39,
+    "amount_krw": 52847796.0,
+    "fee_krw": 132650.0
+   }
+  ]
+ },
+ "lowvol20": {
+  "state": {
+   "name": "lowvol20",
+   "title": "저변동성 20 — S&P500 저변동 상위 20 동등가중",
+   "capital_krw": 20000000,
+   "cash_krw": 973817.8464940027,
+   "positions": {
+    "FE": {
+     "shares": 45.48943608735817,
+     "avg_cost_usd": 39.0985,
+     "last_px": 43.8248
+    },
+    "EVRG": {
+     "shares": 24.55339225569255,
+     "avg_cost_usd": 73.0456,
+     "last_px": 87.37
+    },
+    "ATO": {
+     "shares": 11.426949442584833,
+     "avg_cost_usd": 183.70499999999998,
+     "last_px": 183.705
+    },
+    "REG": {
+     "shares": 26.884321470465945,
+     "avg_cost_usd": 74.642,
+     "last_px": 74.642
+    },
+    "BRK-B": {
+     "shares": 3.7391582677610296,
+     "avg_cost_usd": 478.5,
+     "last_px": 573.72
+    },
+    "FRT": {
+     "shares": 17.410117861417614,
+     "avg_cost_usd": 116.412,
+     "last_px": 116.412
+    },
+    "L": {
+     "shares": 18.43591856007299,
+     "avg_cost_usd": 116.11900000000001,
+     "last_px": 116.119
+    },
+    "O": {
+     "shares": 34.358184692159305,
+     "avg_cost_usd": 60.4918,
+     "last_px": 60.4918
+    },
+    "AEE": {
+     "shares": 19.680408665361334,
+     "avg_cost_usd": 98.9805,
+     "last_px": 98.9805
+    },
+    "SNA": {
+     "shares": 5.918698681835726,
+     "avg_cost_usd": 362.26,
+     "last_px": 362.26
+    },
+    "LIN": {
+     "shares": 4.138165681357594,
+     "avg_cost_usd": 518.13,
+     "last_px": 518.13
+    },
+    "AEP": {
+     "shares": 16.576657655740927,
+     "avg_cost_usd": 129.345,
+     "last_px": 129.345
+    },
+    "PPL": {
+     "shares": 59.32783022915911,
+     "avg_cost_usd": 36.14,
+     "last_px": 36.14
+    },
+    "AFL": {
+     "shares": 17.138330507126472,
+     "avg_cost_usd": 124.61,
+     "last_px": 124.61
+    },
+    "CMS": {
+     "shares": 30.279418183652773,
+     "avg_cost_usd": 70.53,
+     "last_px": 70.53
+    },
+    "DUK": {
+     "shares": 16.37233490105052,
+     "avg_cost_usd": 130.44,
+     "last_px": 130.44
+    },
+    "SO": {
+     "shares": 22.69990821102285,
+     "avg_cost_usd": 94.08,
+     "last_px": 94.08
+    },
+    "XEL": {
+     "shares": 26.32652076544662,
+     "avg_cost_usd": 81.11999999999999,
+     "last_px": 81.12
+    },
+    "CB": {
+     "shares": 5.715222962755988,
+     "avg_cost_usd": 373.66999999999996,
+     "last_px": 373.67
+    },
+    "MSI": {
+     "shares": 3.9101513530458103,
+     "avg_cost_usd": 546.17,
+     "last_px": 546.17
+    }
+   },
+   "last_date": "2026-12-09",
+   "last_rebal_month": "2026-12",
+   "trades": 2413,
+   "current_targets": {
+    "L": 0.05,
+    "FE": 0.05,
+    "EVRG": 0.05,
+    "BRK-B": 0.05,
+    "PPL": 0.05,
+    "AFL": 0.05,
+    "SNA": 0.05,
+    "AEE": 0.05,
+    "AEP": 0.05,
+    "ATO": 0.05,
+    "REG": 0.05,
+    "CMS": 0.05,
+    "DUK": 0.05,
+    "FRT": 0.05,
+    "LIN": 0.05,
+    "O": 0.05,
+    "SO": 0.05,
+    "XEL": 0.05,
+    "CB": 0.05,
+    "MSI": 0.05
+   },
+   "last_signal": {
+    "n_universe": 502,
+    "picks": [
+     {
+      "symbol": "L",
+      "vol60": 0.00824
+     },
+     {
+      "symbol": "FE",
+      "vol60": 0.00883
+     },
+     {
+      "symbol": "EVRG",
+      "vol60": 0.00895
+     },
+     {
+      "symbol": "BRK-B",
+      "vol60": 0.00971
+     },
+     {
+      "symbol": "PPL",
+      "vol60": 0.00996
+     },
+     {
+      "symbol": "AFL",
+      "vol60": 0.00998
+     },
+     {
+      "symbol": "SNA",
+      "vol60": 0.01032
+     },
+     {
+      "symbol": "AEE",
+      "vol60": 0.0104
+     },
+     {
+      "symbol": "AEP",
+      "vol60": 0.01041
+     },
+     {
+      "symbol": "ATO",
+      "vol60": 0.01046
+     },
+     {
+      "symbol": "REG",
+      "vol60": 0.01059
+     },
+     {
+      "symbol": "CMS",
+      "vol60": 0.01071
+     },
+     {
+      "symbol": "DUK",
+      "vol60": 0.01072
+     },
+     {
+      "symbol": "FRT",
+      "vol60": 0.01074
+     },
+     {
+      "symbol": "LIN",
+      "vol60": 0.01081
+     },
+     {
+      "symbol": "O",
+      "vol60": 0.01114
+     },
+     {
+      "symbol": "SO",
+      "vol60": 0.01115
+     },
+     {
+      "symbol": "XEL",
+      "vol60": 0.01121
+     },
+     {
+      "symbol": "CB",
+      "vol60": 0.01122
+     },
+     {
+      "symbol": "MSI",
+      "vol60": 0.0113
+     }
+    ]
+   }
+  },
+  "recent_fills": [
+   {
+    "date": "2026-12-01",
+    "strategy": "lowvol20",
+    "symbol": "DUK",
+    "side": "BUY",
+    "shares": 16.372335,
+    "price_usd": 130.44,
+    "fx": 1323.98,
+    "amount_krw": 2840241.0,
+    "fee_krw": 7072.0
+   },
+   {
+    "date": "2026-12-01",
+    "strategy": "lowvol20",
+    "symbol": "SO",
+    "side": "BUY",
+    "shares": 22.699908,
+    "price_usd": 94.08,
+    "fx": 1323.98,
+    "amount_krw": 2840241.0,
+    "fee_krw": 7072.0
+   },
+   {
+    "date": "2026-12-01",
+    "strategy": "lowvol20",
+    "symbol": "XEL",
+    "side": "BUY",
+    "shares": 26.326521,
+    "price_usd": 81.12,
+    "fx": 1323.98,
+    "amount_krw": 2840241.0,
+    "fee_krw": 7072.0
+   },
+   {
+    "date": "2026-12-01",
+    "strategy": "lowvol20",
+    "symbol": "CB",
+    "side": "BUY",
+    "shares": 5.715223,
+    "price_usd": 373.67,
+    "fx": 1323.98,
+    "amount_krw": 2840241.0,
+    "fee_krw": 7072.0
+   },
+   {
+    "date": "2026-12-01",
+    "strategy": "lowvol20",
+    "symbol": "MSI",
+    "side": "BUY",
+    "shares": 3.910151,
+    "price_usd": 546.17,
+    "fx": 1323.98,
+    "amount_krw": 2840241.0,
+    "fee_krw": 7072.0
+   }
+  ]
+ },
+ "spy_bh": {
+  "state": {
+   "name": "spy_bh",
+   "title": "SPY Buy & Hold",
+   "capital_krw": 20000000,
+   "cash_krw": 0.0,
+   "positions": {
+    "SPY": {
+     "shares": 107.55836785988551,
+     "avg_cost_usd": 169.268,
+     "last_px": 169.268
+    }
+   },
+   "last_date": "2026-12-09",
+   "last_rebal_month": "2015-01",
+   "trades": 1,
+   "current_targets": {
+    "SPY": 1.0
+   },
+   "last_signal": {
+    "pick": "SPY"
+   }
+  },
+  "recent_fills": [
+   {
+    "date": "2015-01-02",
+    "strategy": "spy_bh",
+    "symbol": "SPY",
+    "side": "BUY",
+    "shares": 107.558368,
+    "price_usd": 169.268,
+    "fx": 1093.6,
+    "amount_krw": 20000000.0,
+    "fee_krw": 49801.0
+   }
+  ]
+ },
+ "p6040": {
+  "state": {
+   "name": "p6040",
+   "title": "60/40 SPY/AGG (월 리밸런싱)",
+   "capital_krw": 20000000,
+   "cash_krw": 584.4457674357109,
+   "positions": {
+    "SPY": {
+     "shares": 39.35122234608847,
+     "avg_cost_usd": 251.14105306419688,
+     "last_px": 752.1
+    },
+    "AGG": {
+     "shares": 205.94682574099366,
+     "avg_cost_usd": 88.8081983371291,
+     "last_px": 95.8191
+    }
+   },
+   "last_date": "2026-12-09",
+   "last_rebal_month": "2026-12",
+   "trades": 186,
+   "current_targets": {
+    "SPY": 0.6,
+    "AGG": 0.4
+   },
+   "last_signal": {
+    "pick": "60/40"
+   }
+  },
+  "recent_fills": [
+   {
+    "date": "2026-06-01",
+    "strategy": "p6040",
+    "symbol": "AGG",
+    "side": "BUY",
+    "shares": 6.150775,
+    "price_usd": 96.6353,
+    "fx": 1511.27,
+    "amount_krw": 902319.0,
+    "fee_krw": 2247.0
+   },
+   {
+    "date": "2026-10-01",
+    "strategy": "p6040",
+    "symbol": "SPY",
+    "side": "SELL",
+    "shares": 0.66041,
+    "price_usd": 763.99,
+    "fx": 1360.59,
+    "amount_krw": 683396.0,
+    "fee_krw": 1715.0
+   },
+   {
+    "date": "2026-10-01",
+    "strategy": "p6040",
+    "symbol": "AGG",
+    "side": "BUY",
+    "shares": 5.335244,
+    "price_usd": 93.7514,
+    "fx": 1360.59,
+    "amount_krw": 683615.0,
+    "fee_krw": 1702.0
+   },
+   {
+    "date": "2026-11-02",
+    "strategy": "p6040",
+    "symbol": "AGG",
+    "side": "SELL",
+    "shares": 4.61693,
+    "price_usd": 95.8191,
+    "fx": 1325.52,
+    "amount_krw": 583761.0,
+    "fee_krw": 1465.0
+   },
+   {
+    "date": "2026-11-02",
+    "strategy": "p6040",
+    "symbol": "SPY",
+    "side": "BUY",
+    "shares": 0.583036,
+    "price_usd": 752.1,
+    "fx": 1325.52,
+    "amount_krw": 583861.0,
+    "fee_krw": 1454.0
+   }
+  ]
+ }
+}

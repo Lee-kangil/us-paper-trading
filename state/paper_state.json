@@ -1,0 +1,78 @@
+{
+ "gem": {
+  "name": "gem",
+  "title": "GEM (Antonacci 단순형) — SPY / AGG 12개월 모멘텀",
+  "capital_krw": 20000000,
+  "cash_krw": 20000000.0,
+  "positions": {},
+  "last_date": "2026-12-09",
+  "last_rebal_month": null,
+  "trades": 0,
+  "equity_history": [
+   {
+    "date": "2026-12-09",
+    "equity_krw": 20000000.0
+   }
+  ],
+  "current_targets": {},
+  "last_signal": {}
+ },
+ "gtaa": {
+  "name": "gtaa",
+  "title": "GTAA (Faber 13 단순형) — 10개 자산 10개월 추세",
+  "capital_krw": 20000000,
+  "cash_krw": 20000000.0,
+  "positions": {},
+  "last_date": "2026-12-09",
+  "last_rebal_month": null,
+  "trades": 0,
+  "equity_history": [
+   {
+    "date": "2026-12-09",
+    "equity_krw": 20000000.0
+   }
+  ],
+  "current_targets": {},
+  "last_signal": {}
+ },
+ "trend200": {
+  "name": "trend200",
+  "title": "200일선 타이밍 — SPY vs 200일 SMA (위험 ON/OFF)",
+  "capital_krw": 20000000,
+  "cash_krw": 20000000.0,
+  "positions": {},
+  "last_date": "2026-12-09",
+  "last_rebal_month": null,
+  "trades": 0,
+  "equity_history": [
+   {
+    "date": "2026-12-09",
+    "equity_krw": 20000000.0
+   }
+  ],
+  "current_targets": {},
+  "last_signal": {}
+ },
+ "lowvol20": {
+  "name": "lowvol20",
+  "title": "저변동성 20 — S&P500 저변동 상위 20 동등가중",
+  "capital_krw": 20000000,
+  "cash_krw": 20000000.0,
+  "positions": {},
+  "last_date": "2026-12-09",
+  "last_rebal_month": null,
+  "trades": 0,
+  "equity_history": [
+   {
+    "date": "2026-12-09",
+    "equity_krw": 20000000.0
+   }
+  ],
+  "current_targets": {},
+  "last_signal": {}
+ },
+ "_meta": {
+  "universe_refresh_month": null,
+  "initialized_at": "2026-12-09"
+ }
+}
