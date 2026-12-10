@@ -5,12 +5,12 @@
   "capital_krw": 20000000,
   "cash_krw": 20000000.0,
   "positions": {},
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-08",
   "last_rebal_month": null,
   "trades": 0,
   "equity_history": [
    {
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "equity_krw": 20000000.0
    }
   ],
@@ -23,12 +23,12 @@
   "capital_krw": 20000000,
   "cash_krw": 20000000.0,
   "positions": {},
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-08",
   "last_rebal_month": null,
   "trades": 0,
   "equity_history": [
    {
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "equity_krw": 20000000.0
    }
   ],
@@ -41,12 +41,12 @@
   "capital_krw": 20000000,
   "cash_krw": 20000000.0,
   "positions": {},
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-08",
   "last_rebal_month": null,
   "trades": 0,
   "equity_history": [
    {
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "equity_krw": 20000000.0
    }
   ],
@@ -59,12 +59,12 @@
   "capital_krw": 20000000,
   "cash_krw": 20000000.0,
   "positions": {},
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-08",
   "last_rebal_month": null,
   "trades": 0,
   "equity_history": [
    {
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "equity_krw": 20000000.0
    }
   ],
@@ -73,6 +73,6 @@
  },
  "_meta": {
   "universe_refresh_month": null,
-  "initialized_at": "2026-12-09"
+  "initialized_at": "2026-12-08"
  }
 }
