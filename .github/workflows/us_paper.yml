@@ -1,0 +1,68 @@
+name: US Paper + Report
+
+on:
+  schedule:
+    - cron: "0 22 * * 1-5"
+    - cron: "30 0 * * 2-6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: us-paper
+  cancel-in-progress: false
+
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONUTF8: "1"
+      TZ: Asia/Seoul
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Run daily step
+        run: |
+          for i in 1 2 3; do
+            if python -u src/run_daily.py; then
+              echo "페이퍼 갱신 성공 (${i}회차)"
+              exit 0
+            fi
+            echo "::warning::[재시도] ${i}회차 실패"
+            if [ "${i}" -lt 3 ]; then sleep 30; fi
+          done
+          echo "::error::run_daily.py가 3회 모두 실패 — 중단"
+          exit 1
+
+      - name: Build report
+        run: python -u src/report.py
+
+      - name: Commit state, logs, report
+        run: |
+          set -eu
+          touch docs/.nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state log docs
+          if git diff --staged --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "paper $(TZ=Asia/Seoul date +%F)"
+          fi
+          git pull --rebase --autostash || true
+          if ! git push; then
+            echo "::warning::푸시 실패 — rebase 후 1회 재시도"
+            git pull --rebase --autostash || true
+            git push || echo "::warning::상태 푸시 실패"
+          fi
