@@ -16,7 +16,18 @@ DOCS = os.path.join(ROOT, "docs")
 BRANCH = "gh-pages"
 
 
+IDENT = {
+    "GIT_AUTHOR_NAME": "github-actions[bot]",
+    "GIT_AUTHOR_EMAIL": "41898282+github-actions[bot]@users.noreply.github.com",
+    "GIT_COMMITTER_NAME": "github-actions[bot]",
+    "GIT_COMMITTER_EMAIL": "41898282+github-actions[bot]@users.noreply.github.com",
+}
+
+
 def _run(args, **kw):
+    env = dict(os.environ)
+    env.update(IDENT)
+    kw.setdefault("env", env)
     return subprocess.run(args, capture_output=True, text=True, cwd=ROOT, **kw)
 
 
@@ -36,7 +47,6 @@ def publish(docs=DOCS, branch=BRANCH):
     if tree.returncode != 0:
         print(f"mktree 실패: {tree.stderr.strip()}")
         return False
-    parent = _run(["git", "rev-parse", "FETCH_HEAD"])
     _run(["git", "fetch", "--depth=1", "origin", branch])
     parent = _run(["git", "rev-parse", "FETCH_HEAD"])
     msg = f"docs: report {files[0] if files else ''}".strip()
