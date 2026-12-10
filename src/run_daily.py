@@ -62,6 +62,18 @@ def append_csv(path, rows, fields):
             w.writerow(r)
 
 
+def build_and_publish(skip_report=False):
+    """리포트 생성 → gh-pages 발행(Actions에서만)."""
+    if skip_report:
+        return
+    R.main()
+    try:
+        import publish_pages
+        publish_pages.main()
+    except Exception as e:  # noqa: BLE001 - 발행 실패가 거래 기록을 막지 않게
+        print(f"::warning::Pages 발행 생략 ({e})")
+
+
 def bar_is_final(asof):
     """asof 세션이 확정됐는지 — 미국 장 마감(16:00 ET) + 20분 이후면 확정."""
     et = datetime.now(ZoneInfo("America/New_York"))
@@ -119,16 +131,14 @@ def main():
     # 2) 확정 세션 가드
     if not args.asof and not bar_is_final(asof):
         print(f"    최신 봉 {asof.date()}는 아직 장중 값 — 이번 실행은 건너뛴다")
-        if not args.skip_report:
-            R.main()
+        build_and_publish(args.skip_report)
         return 0
 
     # 3) 멱등 가드
     done = [s.get("last_date") for n, s in st.items() if n != META_KEY]
     if done and all(d and pd.Timestamp(d) >= asof for d in done) and not args.force:
         print(f"    {asof.date()} 이미 처리됨 — 건너뛴다")
-        if not args.skip_report:
-            R.main()
+        build_and_publish(args.skip_report)
         return 0
 
     # 4) 저변동성 유니버스: 달이 바뀌었거나 캐시에 없으면 전체 재수집
@@ -168,13 +178,7 @@ def main():
     if all_fills:
         print(f"[3] 체결 {len(all_fills)}건 기록 → log/trades.csv")
 
-    if not args.skip_report:
-        R.main()
-        try:
-            import publish_pages
-            publish_pages.main()
-        except Exception as e:  # noqa: BLE001 - 발행 실패가 거래 기록을 막지 않게
-            print(f"::warning::Pages 발행 생략 ({e})")
+    build_and_publish(args.skip_report)
     return 0
 
 
