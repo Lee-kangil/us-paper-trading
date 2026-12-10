@@ -3,37 +3,82 @@
   "name": "gem",
   "title": "GEM (Antonacci 단순형) — SPY / AGG 12개월 모멘텀",
   "capital_krw": 20000000,
-  "cash_krw": 20000000.0,
-  "positions": {},
-  "last_date": "2026-12-08",
-  "last_rebal_month": null,
-  "trades": 0,
+  "cash_krw": 0.0,
+  "positions": {
+   "SPY": {
+    "shares": 20.85536713610481,
+    "avg_cost_usd": 724.75,
+    "last_px": 724.75
+   }
+  },
+  "last_date": "2026-12-09",
+  "last_rebal_month": "2026-12",
+  "trades": 1,
   "equity_history": [
    {
     "date": "2026-12-08",
     "equity_krw": 20000000.0
+   },
+   {
+    "date": "2026-12-09",
+    "equity_krw": 19910289.0
    }
   ],
-  "current_targets": {},
-  "last_signal": {}
+  "current_targets": {
+   "SPY": 1.0
+  },
+  "last_signal": {
+   "SPY_12m": 0.0725,
+   "AGG_12m": 0.0012,
+   "pick": "SPY"
+  }
  },
  "gtaa": {
   "name": "gtaa",
   "title": "GTAA (Faber 13 단순형) — 10개 자산 10개월 추세",
   "capital_krw": 20000000,
-  "cash_krw": 20000000.0,
-  "positions": {},
-  "last_date": "2026-12-08",
-  "last_rebal_month": null,
-  "trades": 0,
+  "cash_krw": 20000.000000003725,
+  "positions": {
+   "VNQ": {
+    "shares": 156.83228504943983,
+    "avg_cost_usd": 96.28,
+    "last_px": 96.28
+   }
+  },
+  "last_date": "2026-12-09",
+  "last_rebal_month": "2026-12",
+  "trades": 1,
   "equity_history": [
    {
     "date": "2026-12-08",
     "equity_krw": 20000000.0
+   },
+   {
+    "date": "2026-12-09",
+    "equity_krw": 19910379.0
    }
   ],
-  "current_targets": {},
-  "last_signal": {}
+  "current_targets": {
+   "VNQ": 1.0
+  },
+  "last_signal": {
+   "above": [
+    "VNQ"
+   ],
+   "gap_vs_sma": {
+    "SPY": -0.008,
+    "IWM": -0.0216,
+    "QQQ": -0.0403,
+    "VGK": -0.0018,
+    "EWJ": -0.0183,
+    "VWO": -0.0643,
+    "VNQ": 0.0249,
+    "DBC": -0.0018,
+    "GLD": -0.1213,
+    "TLT": -0.0136
+   },
+   "pick": "1개 동등가중"
+  }
  },
  "trend200": {
   "name": "trend200",
@@ -41,38 +86,259 @@
   "capital_krw": 20000000,
   "cash_krw": 20000000.0,
   "positions": {},
-  "last_date": "2026-12-08",
-  "last_rebal_month": null,
+  "last_date": "2026-12-09",
+  "last_rebal_month": "2026-12",
   "trades": 0,
   "equity_history": [
    {
     "date": "2026-12-08",
     "equity_krw": 20000000.0
+   },
+   {
+    "date": "2026-12-09",
+    "equity_krw": 20000000.0
    }
   ],
   "current_targets": {},
-  "last_signal": {}
+  "last_signal": {
+   "close": 724.75,
+   "sma200": 733.06,
+   "gap": -0.0113,
+   "state": "위험 OFF"
+  }
  },
  "lowvol20": {
   "name": "lowvol20",
   "title": "저변동성 20 — S&P500 저변동 상위 20 동등가중",
   "capital_krw": 20000000,
-  "cash_krw": 20000000.0,
-  "positions": {},
-  "last_date": "2026-12-08",
-  "last_rebal_month": null,
-  "trades": 0,
+  "cash_krw": 999.9999999998836,
+  "positions": {
+   "L": {
+    "shares": 6.9283678639035395,
+    "avg_cost_usd": 109.08,
+    "last_px": 109.08
+   },
+   "FE": {
+    "shares": 16.280619702597978,
+    "avg_cost_usd": 46.42,
+    "last_px": 46.42
+   },
+   "EVRG": {
+    "shares": 8.843275995724294,
+    "avg_cost_usd": 85.46,
+    "last_px": 85.46
+   },
+   "AFL": {
+    "shares": 6.068789581583538,
+    "avg_cost_usd": 124.53,
+    "last_px": 124.53
+   },
+   "PPL": {
+    "shares": 21.754357127075355,
+    "avg_cost_usd": 34.74,
+    "last_px": 34.74
+   },
+   "BRK-B": {
+    "shares": 1.3224139820374776,
+    "avg_cost_usd": 571.49,
+    "last_px": 571.49
+   },
+   "ATO": {
+    "shares": 4.455526273992441,
+    "avg_cost_usd": 169.62,
+    "last_px": 169.62
+   },
+   "AEE": {
+    "shares": 6.836240312931688,
+    "avg_cost_usd": 110.55,
+    "last_px": 110.55
+   },
+   "SNA": {
+    "shares": 2.1304233145249984,
+    "avg_cost_usd": 354.74,
+    "last_px": 354.74
+   },
+   "FRT": {
+    "shares": 6.75376556384806,
+    "avg_cost_usd": 111.89999999999999,
+    "last_px": 111.9
+   },
+   "CMS": {
+    "shares": 10.731984757094548,
+    "avg_cost_usd": 70.42,
+    "last_px": 70.42
+   },
+   "LIN": {
+    "shares": 1.4534702026975115,
+    "avg_cost_usd": 519.96,
+    "last_px": 519.96
+   },
+   "DUK": {
+    "shares": 5.823288384917538,
+    "avg_cost_usd": 129.78,
+    "last_px": 129.78
+   },
+   "AEP": {
+    "shares": 5.919529776725919,
+    "avg_cost_usd": 127.67,
+    "last_px": 127.67
+   },
+   "REG": {
+    "shares": 10.036472331933572,
+    "avg_cost_usd": 75.3,
+    "last_px": 75.3
+   },
+   "XEL": {
+    "shares": 9.531420943304303,
+    "avg_cost_usd": 79.29,
+    "last_px": 79.29
+   },
+   "NI": {
+    "shares": 16.94118732559063,
+    "avg_cost_usd": 44.61,
+    "last_px": 44.61
+   },
+   "DTE": {
+    "shares": 5.51639683645692,
+    "avg_cost_usd": 137.0,
+    "last_px": 137.0
+   },
+   "O": {
+    "shares": 12.744458121325431,
+    "avg_cost_usd": 59.3,
+    "last_px": 59.3
+   },
+   "SO": {
+    "shares": 7.98593844116779,
+    "avg_cost_usd": 94.54,
+    "last_px": 94.54
+   }
+  },
+  "last_date": "2026-12-09",
+  "last_rebal_month": "2026-12",
+  "trades": 20,
   "equity_history": [
    {
     "date": "2026-12-08",
     "equity_krw": 20000000.0
+   },
+   {
+    "date": "2026-12-09",
+    "equity_krw": 19910294.0
    }
   ],
-  "current_targets": {},
-  "last_signal": {}
+  "current_targets": {
+   "L": 0.05,
+   "FE": 0.05,
+   "EVRG": 0.05,
+   "AFL": 0.05,
+   "PPL": 0.05,
+   "BRK-B": 0.05,
+   "ATO": 0.05,
+   "AEE": 0.05,
+   "SNA": 0.05,
+   "FRT": 0.05,
+   "CMS": 0.05,
+   "LIN": 0.05,
+   "DUK": 0.05,
+   "AEP": 0.05,
+   "REG": 0.05,
+   "XEL": 0.05,
+   "NI": 0.05,
+   "DTE": 0.05,
+   "O": 0.05,
+   "SO": 0.05
+  },
+  "last_signal": {
+   "n_universe": 502,
+   "picks": [
+    {
+     "symbol": "L",
+     "vol60": 0.00832
+    },
+    {
+     "symbol": "FE",
+     "vol60": 0.00875
+    },
+    {
+     "symbol": "EVRG",
+     "vol60": 0.00898
+    },
+    {
+     "symbol": "AFL",
+     "vol60": 0.00964
+    },
+    {
+     "symbol": "PPL",
+     "vol60": 0.00986
+    },
+    {
+     "symbol": "BRK-B",
+     "vol60": 0.01001
+    },
+    {
+     "symbol": "ATO",
+     "vol60": 0.01023
+    },
+    {
+     "symbol": "AEE",
+     "vol60": 0.01026
+    },
+    {
+     "symbol": "SNA",
+     "vol60": 0.01046
+    },
+    {
+     "symbol": "FRT",
+     "vol60": 0.01057
+    },
+    {
+     "symbol": "CMS",
+     "vol60": 0.01058
+    },
+    {
+     "symbol": "LIN",
+     "vol60": 0.01059
+    },
+    {
+     "symbol": "DUK",
+     "vol60": 0.01062
+    },
+    {
+     "symbol": "AEP",
+     "vol60": 0.01072
+    },
+    {
+     "symbol": "REG",
+     "vol60": 0.01083
+    },
+    {
+     "symbol": "XEL",
+     "vol60": 0.01087
+    },
+    {
+     "symbol": "NI",
+     "vol60": 0.01103
+    },
+    {
+     "symbol": "DTE",
+     "vol60": 0.01106
+    },
+    {
+     "symbol": "O",
+     "vol60": 0.01109
+    },
+    {
+     "symbol": "SO",
+     "vol60": 0.01114
+    }
+   ]
+  }
  },
  "_meta": {
-  "universe_refresh_month": null,
-  "initialized_at": "2026-12-08"
+  "universe_refresh_month": "2026-12",
+  "initialized_at": "2026-12-08",
+  "last_run": "2026-12-10 20:25:28 KST",
+  "last_asof": "2026-12-09"
  }
 }
