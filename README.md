@@ -4,7 +4,7 @@
 **실제 주문·결제는 하지 않습니다.** 브로커 API 연동도 없습니다.
 
 - 리포트(GitHub Pages): https://lee-kangil.github.io/us-paper-trading/
-- 전략당 초기자금 20,000,000원, 2026-12-09 종가에서 현금으로 시작
+- 전략당 초기자금 20,000,000원 · 2026-12-09 종가에 첫 진입(그 전에는 전액 현금)
 - 매 평일 22:00 UTC(한국 07:00) 미국 장 마감 후 자동 실행
 
 ## 왜 이걸 돌리나
@@ -104,6 +104,7 @@ src/strategies/        gem.py, gtaa.py, trend200.py, lowvol20.py
 src/engine.py          상태 전진, 목표비중 → 주문, 비용·환율 회계
 src/run_daily.py       하루 1회 실행(데이터 → 전략 → 상태·로그 → 리포트)
 src/report.py          docs/index.html 생성(자체 완결 HTML/SVG)
+src/publish_pages.py   docs/ → gh-pages 브랜치 발행(Actions에서만)
 state/paper_state.json 4개 계좌 상태
 log/trades.csv         체결 기록
 log/equity.csv         일별 평가금액
@@ -115,7 +116,8 @@ data/sp500.csv         유니버스(현재 구성종목 스냅샷)
 
 `.github/workflows/us_paper.yml` — `US Paper + Report`
 평일 22:00 UTC(07:00 KST, 미국 마감 후) + 백업 크론 1회. 멱등 가드로 하루 한 번만 갱신합니다.
-상태·로그·리포트를 커밋하고 `docs/`를 GitHub Pages로 발행합니다.
+상태·로그·리포트를 `main`에 커밋하고, 같은 리포트를 `gh-pages` 브랜치로도 밀어 GitHub Pages를 갱신합니다
+(`.github/workflows/us_paper.yml`은 GitHub App 권한 때문에 저장소 소유자가 직접 추가했습니다).
 
 ## 하지 않는 것
 
