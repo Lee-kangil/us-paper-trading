@@ -170,6 +170,11 @@ def main():
 
     if not args.skip_report:
         R.main()
+        try:
+            import publish_pages
+            publish_pages.main()
+        except Exception as e:  # noqa: BLE001 - 발행 실패가 거래 기록을 막지 않게
+            print(f"::warning::Pages 발행 생략 ({e})")
     return 0
 
 

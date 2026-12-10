@@ -255,6 +255,13 @@ def main():
     if last:
         with open(os.path.join(DOCS, f"report_{last}.html"), "w", encoding="utf-8") as f:
             f.write(html)
+    # 날짜별 사본은 최근 60개만 남긴다(리포지토리 비대화 방지)
+    old = sorted(f for f in os.listdir(DOCS) if f.startswith("report_") and f.endswith(".html"))
+    for f in old[:-60]:
+        try:
+            os.remove(os.path.join(DOCS, f))
+        except OSError:
+            pass
     open(os.path.join(DOCS, ".nojekyll"), "w").close()
     print(f"리포트 생성: docs/index.html ({len(html):,} bytes)")
 
