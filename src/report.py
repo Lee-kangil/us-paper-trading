@@ -8,6 +8,8 @@ import json
 import os
 from datetime import date
 
+import engine as E
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, "state", "paper_state.json")
 TRADES = os.path.join(ROOT, "log", "trades.csv")
@@ -43,6 +45,32 @@ def fmt_pct(v):
     if v is None:
         return "-"
     return f"{v*100:+.2f}%"
+
+
+def asof_marks(symbols, panel, asof):
+    """기준일 종가로 보유 종목 평가가를 만든다.
+
+    종가를 못 찾은 종목은 키를 넣지 않는다(표시 단계에서 마지막 체결가·평단으로 폴백).
+    종가 조회는 엔진과 같은 함수(price_at)를 써서 총 평가금액과 기준을 맞춘다.
+    """
+    if panel is None or not asof or getattr(panel, "empty", True):
+        return {}
+    marks = {}
+    for sym in symbols:
+        px = E.price_at(panel, sym, asof)
+        if px is not None:
+            marks[sym] = px
+    return marks
+
+
+def holding_price(pos, marks, sym):
+    """보유 종목 평가 기준가: 기준일 종가 → 마지막 체결가 → 평단."""
+    px = (marks or {}).get(sym)
+    if px is None:
+        px = pos.get("last_px")
+    if px is None:
+        px = pos.get("avg_cost_usd")
+    return float(px or 0.0)
 
 
 def mdd(series):
@@ -198,14 +226,18 @@ def build(state, trades):
         if pos:
             html.append("<table style='margin-top:10px'><tr><th>종목</th><th>주수</th><th>평가액(원)</th><th>비중</th></tr>")
             fx = st.get("_fx", 1) or 1
+            marks = st.get("_marks") or {}
             rows_pos = []
             for sym, p in pos.items():
-                v = p["shares"] * (p.get("last_px") or p.get("avg_cost_usd", 0)) * fx
+                v = p["shares"] * holding_price(p, marks, sym) * fx
                 rows_pos.append((sym, p["shares"], v, v / eq if eq else 0))
             for sym, sh, v, w in sorted(rows_pos, key=lambda r: -r[2]):
                 html.append(f"<tr><td>{sym}</td><td>{sh:,.4f}</td>"
                             f"<td>{fmt_krw(v)}</td><td>{w*100:.1f}%</td></tr>")
             html.append("</table>")
+            stale = [sym for sym in pos if sym not in marks]
+            if stale:
+                html.append(f'<div class="note">기준일 종가 없음(마지막 체결가로 평가): {", ".join(stale)}</div>')
         else:
             html.append('<div class="note">보유 종목 없음(현금 100%)</div>')
         mine = [t for t in trades if t.get("strategy") == n][-8:]
@@ -232,17 +264,22 @@ def main():
     if not state:
         print("state/paper_state.json 없음 — 리포트를 만들지 않는다")
         return
-    # 평가액 계산용 환율을 상태에 심는다(보유 표시용).
+    # 평가액 계산용 환율·기준일 종가를 상태에 심는다(보유 표시용).
     try:
         import data as D
         fx = D.load_cache("fx")
+        prices = D.load_cache("prices")
         for st in state.values():
             hist = st.get("equity_history") or []
-            if hist and len(fx):
-                s = fx["KRW=X"].loc[:hist[-1]["date"]].dropna()
+            if not hist:
+                continue
+            asof = hist[-1]["date"]
+            if len(fx):
+                s = fx["KRW=X"].loc[:asof].dropna()
                 st["_fx"] = float(s.iloc[-1]) if len(s) else 1.0
+            st["_marks"] = asof_marks((st.get("positions") or {}).keys(), prices, asof)
     except Exception as e:  # noqa: BLE001
-        print(f"환율 로드 생략: {e}")
+        print(f"환율/종가 로드 생략: {e}")
     html = build(state, load_trades())
     os.makedirs(DOCS, exist_ok=True)
     with open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8") as f:
