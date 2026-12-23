@@ -11,7 +11,7 @@
     "last_px": 724.75
    }
   },
-  "last_date": "2026-12-22",
+  "last_date": "2026-12-23",
   "last_rebal_month": "2026-12",
   "trades": 1,
   "equity_history": [
@@ -58,6 +58,10 @@
    {
     "date": "2026-12-22",
     "equity_krw": 20317430.0
+   },
+   {
+    "date": "2026-12-23",
+    "equity_krw": 20480841.0
    }
   ],
   "current_targets": {
@@ -81,7 +85,7 @@
     "last_px": 96.28
    }
   },
-  "last_date": "2026-12-22",
+  "last_date": "2026-12-23",
   "last_rebal_month": "2026-12",
   "trades": 1,
   "equity_history": [
@@ -128,6 +132,10 @@
    {
     "date": "2026-12-22",
     "equity_krw": 20160963.0
+   },
+   {
+    "date": "2026-12-23",
+    "equity_krw": 20346721.0
    }
   ],
   "current_targets": {
@@ -156,11 +164,17 @@
   "name": "trend200",
   "title": "200일선 타이밍 — SPY vs 200일 SMA (위험 ON/OFF)",
   "capital_krw": 20000000,
-  "cash_krw": 20000000.0,
-  "positions": {},
-  "last_date": "2026-12-22",
+  "cash_krw": 0.0,
+  "positions": {
+   "SPY": {
+    "shares": 20.27438144175892,
+    "avg_cost_usd": 734.44,
+    "last_px": 734.44
+   }
+  },
+  "last_date": "2026-12-23",
   "last_rebal_month": "2026-12",
-  "trades": 0,
+  "trades": 1,
   "equity_history": [
    {
     "date": "2026-12-08",
@@ -205,14 +219,20 @@
    {
     "date": "2026-12-22",
     "equity_krw": 20000000.0
+   },
+   {
+    "date": "2026-12-23",
+    "equity_krw": 19910289.0
    }
   ],
-  "current_targets": {},
+  "current_targets": {
+   "SPY": 1.0
+  },
   "last_signal": {
-   "close": 728.7,
-   "sma200": 732.17,
-   "gap": -0.0047,
-   "state": "위험 OFF"
+   "close": 734.44,
+   "sma200": 732.2,
+   "gap": 0.0031,
+   "state": "위험 ON"
   }
  },
  "lowvol20": {
@@ -322,7 +342,7 @@
     "last_px": 94.54
    }
   },
-  "last_date": "2026-12-22",
+  "last_date": "2026-12-23",
   "last_rebal_month": "2026-12",
   "trades": 20,
   "equity_history": [
@@ -369,6 +389,10 @@
    {
     "date": "2026-12-22",
     "equity_krw": 19700088.0
+   },
+   {
+    "date": "2026-12-23",
+    "equity_krw": 19811354.0
    }
   ],
   "current_targets": {
@@ -482,7 +506,7 @@
  "_meta": {
   "universe_refresh_month": "2026-12",
   "initialized_at": "2026-12-08",
-  "last_run": "2026-12-23 07:22:11 KST",
-  "last_asof": "2026-12-22"
+  "last_run": "2026-12-24 07:22:28 KST",
+  "last_asof": "2026-12-23"
  }
 }
