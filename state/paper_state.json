@@ -11,7 +11,7 @@
     "last_px": 724.75
    }
   },
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "last_rebal_month": "2026-12",
   "trades": 1,
   "equity_history": [
@@ -78,6 +78,10 @@
    {
     "date": "2026-12-30",
     "equity_krw": 20314653.0
+   },
+   {
+    "date": "2026-12-31",
+    "equity_krw": 20078660.0
    }
   ],
   "current_targets": {
@@ -101,7 +105,7 @@
     "last_px": 96.28
    }
   },
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "last_rebal_month": "2026-12",
   "trades": 1,
   "equity_history": [
@@ -168,6 +172,10 @@
    {
     "date": "2026-12-30",
     "equity_krw": 20141467.0
+   },
+   {
+    "date": "2026-12-31",
+    "equity_krw": 19808915.0
    }
   ],
   "current_targets": {
@@ -198,7 +206,7 @@
   "capital_krw": 20000000,
   "cash_krw": 19659974.353480604,
   "positions": {},
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "last_rebal_month": "2026-12",
   "trades": 2,
   "equity_history": [
@@ -265,13 +273,17 @@
    {
     "date": "2026-12-30",
     "equity_krw": 19659974.0
+   },
+   {
+    "date": "2026-12-31",
+    "equity_krw": 19659974.0
    }
   ],
   "current_targets": {},
   "last_signal": {
-   "close": 729.61,
-   "sma200": 733.99,
-   "gap": -0.006,
+   "close": 723.41,
+   "sma200": 734.29,
+   "gap": -0.0148,
    "state": "위험 OFF"
   }
  },
@@ -382,7 +394,7 @@
     "last_px": 94.54
    }
   },
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "last_rebal_month": "2026-12",
   "trades": 20,
   "equity_history": [
@@ -449,6 +461,10 @@
    {
     "date": "2026-12-30",
     "equity_krw": 19739519.0
+   },
+   {
+    "date": "2026-12-31",
+    "equity_krw": 19509433.0
    }
   ],
   "current_targets": {
@@ -562,7 +578,7 @@
  "_meta": {
   "universe_refresh_month": "2026-12",
   "initialized_at": "2026-12-08",
-  "last_run": "2026-12-31 07:22:58 KST",
-  "last_asof": "2026-12-30"
+  "last_run": "2027-01-01 07:22:39 KST",
+  "last_asof": "2026-12-31"
  }
 }
